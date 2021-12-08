@@ -1,1 +1,3 @@
-TODO: Redirect to sub-wikis
+# [Doors](https://github.com/oninoni/intrepid/wiki/Doors)
+
+***
