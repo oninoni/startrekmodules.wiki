@@ -1,5 +1,5 @@
 * [Home](https://github.com/oninoni/intrepid/wiki)
-  * https://github.com/oninoni/intrepid/wiki/Integration-with-the-Hammer-Editor
+  * [Map Integration (Hammer Editor)](https://github.com/oninoni/intrepid/wiki/Integration-with-the-Hammer-Editor)
     * [LCARS](https://github.com/oninoni/intrepid/wiki/LCARS)
     * [Doors](https://github.com/oninoni/intrepid/wiki/Doors)
     * [Forcefields](https://github.com/oninoni/intrepid/wiki/Doors)
