@@ -1,1 +1,0 @@
-TODO: document hammer integration of transporter pads
