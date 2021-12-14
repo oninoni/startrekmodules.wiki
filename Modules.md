@@ -3,8 +3,7 @@ Modules need to be placed as a folder into "lua/star_trek/" and have to contain 
 
 A typical module Index file would look like this:
 
-`
-	Star_Trek.Damage = Star_Trek.Damage or {}
+`	Star_Trek.Damage = Star_Trek.Damage or {}
 
 	if CLIENT then
 		include("sh_config.lua")
@@ -17,5 +16,4 @@ A typical module Index file would look like this:
 
 		include("sh_config.lua")
 		include("sv_damage.lua")
-	end
-`
+	end`
