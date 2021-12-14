@@ -4,20 +4,18 @@ Modules need to be placed as a folder into "lua/star_trek/" and have to contain 
 A typical module Index file would look like this:
 
 `
-Star_Trek:RequireModules("sections")
+	Star_Trek.Damage = Star_Trek.Damage or {}
 
-Star_Trek.Damage = Star_Trek.Damage or {}
+	if CLIENT then
+		include("sh_config.lua")
+		include("cl_damage.lua")
+	end
 
-if CLIENT then
-	include("sh_config.lua")
-	include("cl_damage.lua")
-end
+	if SERVER then
+		AddCSLuaFile("sh_config.lua")
+		AddCSLuaFile("cl_damage.lua")
 
-if SERVER then
-	AddCSLuaFile("sh_config.lua")
-	AddCSLuaFile("cl_damage.lua")
-
-	include("sh_config.lua")
-	include("sv_damage.lua")
-end
+		include("sh_config.lua")
+		include("sv_damage.lua")
+	end
 `
