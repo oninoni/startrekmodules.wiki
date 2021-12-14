@@ -1,6 +1,6 @@
 * [Home](https://github.com/oninoni/intrepid/wiki)
   * [Map Integration (Hammer Editor)](https://github.com/oninoni/intrepid/wiki/Integration-with-the-Hammer-Editor)
-    * [LCARS](https://github.com/oninoni/intrepid/wiki/LCARS)
+    * [LCARS Basic Interface](https://github.com/oninoni/intrepid/wiki/LCARS)
     * [Doors](https://github.com/oninoni/intrepid/wiki/Doors)
     * [Forcefields](https://github.com/oninoni/intrepid/wiki/Doors)
     * [Sections](https://github.com/oninoni/intrepid/wiki/Sections)
