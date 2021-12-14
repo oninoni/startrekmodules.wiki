@@ -1,5 +1,5 @@
-# [LCARS](https://github.com/oninoni/intrepid/wiki/LCARS)
-TODO: summary
+# [LCARS Basic Interface](https://github.com/oninoni/intrepid/wiki/LCARS-Basic-Interface)
+Provides a simple button list in the Star Trek LCARS Menu style.
 
 # [Doors](https://github.com/oninoni/intrepid/wiki/Doors)
 TODO: summary
