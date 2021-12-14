@@ -3,7 +3,8 @@ Modules need to be placed as a folder into "lua/star_trek/" and have to contain 
 
 A typical module Index file would look like this:
 
-`---------------------------------------
+`
+---------------------------------------
 --           Alert | Index           --
 ---------------------------------------
 
@@ -25,4 +26,5 @@ if CLIENT then
 	include("sh_config.lua")
 	include("sh_sounds.lua")
 	include("cl_alert.lua")
-end`
+end
+`
