@@ -29,7 +29,7 @@ If a button is given a name it is displayed. If no name is given no button will 
 * lcars_button_color_[I]: Determines the color of the button.
 This uses an enum system. Possible values can found in the config of the lcars module in: [/lua/star_trek/lcars/resources/sh_colors.lua](https://github.com/oninoni/intrepid/blob/master/lua/star_trek/lcars/resources/sh_colors.lua) as the keys of the **Star_Trek.LCARS.Colors** table.
 
-* lcars_linked_case: Gives the name of an ???? entity, that can be optionally provided, to expand the number of possible outputs.
+* lcars_linked_case: Gives the name of an logic_case entity, that can be optionally provided, to expand the number of possible outputs.
 If a button is pressed, the menu fires the InValue input of the given entity with the number of the button being its parameter.
 
 * lcars_keep_open: If set, the menu will stay open, when a button is pressed. It will also make a beeping sound instead of a closing sound.
